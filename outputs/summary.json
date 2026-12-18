@@ -1,0 +1,252 @@
+{
+  "profile": {
+    "n_baskets": 9835,
+    "n_items": 169,
+    "mean_basket_size": 4.409456024402644,
+    "median_basket_size": 3.0,
+    "max_basket_size": 32,
+    "single_item_share": 0.21952211489578038,
+    "matrix_density": 0.026091455765696117,
+    "top_items": {
+      "whole milk": 0.2555,
+      "other vegetables": 0.1935,
+      "rolls/buns": 0.1839,
+      "soda": 0.1744,
+      "yogurt": 0.1395,
+      "bottled water": 0.1105,
+      "root vegetables": 0.109,
+      "tropical fruit": 0.1049,
+      "shopping bags": 0.0985,
+      "sausage": 0.094
+    },
+    "items_for_80pct_of_purchases": 54
+  },
+  "thresholds": {
+    "min_support": 0.01,
+    "min_confidence": 0.3,
+    "min_lift": 1.0,
+    "rec_min_support": 0.002,
+    "gamma": 0.5
+  },
+  "n_frequent_itemsets": 333,
+  "itemsets_by_length": {
+    "1": 88,
+    "2": 213,
+    "3": 32
+  },
+  "n_rules": 125,
+  "n_significant_rules_fdr5": 125,
+  "rule_lift_median": 1.7889769190347224,
+  "rule_lift_max": 3.295045459323103,
+  "rule_confidence_median": 0.3978494623655914,
+  "hub_products": [
+    "beef",
+    "other vegetables",
+    "root vegetables",
+    "whole milk",
+    "yogurt"
+  ],
+  "top_rules": [
+    {
+      "antecedents": "citrus fruit + other vegetables",
+      "consequents": "root vegetables",
+      "support": 0.01,
+      "confidence": 0.359,
+      "lift": 3.295
+    },
+    {
+      "antecedents": "other vegetables + tropical fruit",
+      "consequents": "root vegetables",
+      "support": 0.012,
+      "confidence": 0.343,
+      "lift": 3.145
+    },
+    {
+      "antecedents": "beef",
+      "consequents": "root vegetables",
+      "support": 0.017,
+      "confidence": 0.331,
+      "lift": 3.04
+    },
+    {
+      "antecedents": "citrus fruit + root vegetables",
+      "consequents": "other vegetables",
+      "support": 0.01,
+      "confidence": 0.586,
+      "lift": 3.03
+    },
+    {
+      "antecedents": "root vegetables + tropical fruit",
+      "consequents": "other vegetables",
+      "support": 0.012,
+      "confidence": 0.585,
+      "lift": 3.021
+    },
+    {
+      "antecedents": "other vegetables + whole milk",
+      "consequents": "root vegetables",
+      "support": 0.023,
+      "confidence": 0.31,
+      "lift": 2.842
+    },
+    {
+      "antecedents": "curd + whole milk",
+      "consequents": "yogurt",
+      "support": 0.01,
+      "confidence": 0.385,
+      "lift": 2.761
+    },
+    {
+      "antecedents": "rolls/buns + root vegetables",
+      "consequents": "other vegetables",
+      "support": 0.012,
+      "confidence": 0.502,
+      "lift": 2.595
+    },
+    {
+      "antecedents": "root vegetables + yogurt",
+      "consequents": "other vegetables",
+      "support": 0.013,
+      "confidence": 0.5,
+      "lift": 2.584
+    },
+    {
+      "antecedents": "tropical fruit + whole milk",
+      "consequents": "yogurt",
+      "support": 0.015,
+      "confidence": 0.358,
+      "lift": 2.568
+    }
+  ],
+  "recommender": {
+    "train_baskets": 7868,
+    "test_baskets": 1967,
+    "rule_base_size": 21244,
+    "results": {
+      "Popularity baseline": {
+        "n_test_baskets": 1535,
+        "hit_rate@1": 0.08990228013029317,
+        "hit_rate@3": 0.19609120521172638,
+        "hit_rate@5": 0.2762214983713355,
+        "hit_rate@10": 0.39543973941368077,
+        "mrr@10": 0.16680704203505498,
+        "n_long_tail_targets": 976,
+        "long_tail_hit_rate@1": 0.0,
+        "long_tail_hit_rate@3": 0.0,
+        "long_tail_hit_rate@5": 0.0010245901639344263,
+        "long_tail_hit_rate@10": 0.04918032786885246,
+        "catalogue_coverage@5": 15
+      },
+      "Rules, confidence only": {
+        "n_test_baskets": 1535,
+        "hit_rate@1": 0.08925081433224756,
+        "hit_rate@3": 0.20521172638436483,
+        "hit_rate@5": 0.2710097719869707,
+        "hit_rate@10": 0.40781758957654723,
+        "mrr@10": 0.1712209813349878,
+        "n_long_tail_targets": 976,
+        "long_tail_hit_rate@1": 0.0010245901639344263,
+        "long_tail_hit_rate@3": 0.004098360655737705,
+        "long_tail_hit_rate@5": 0.014344262295081968,
+        "long_tail_hit_rate@10": 0.13217213114754098,
+        "catalogue_coverage@5": 32
+      },
+      "Rules, confidence x lift^0.5": {
+        "n_test_baskets": 1535,
+        "hit_rate@1": 0.08403908794788274,
+        "hit_rate@3": 0.1973941368078176,
+        "hit_rate@5": 0.26449511400651465,
+        "hit_rate@10": 0.41172638436482084,
+        "mrr@10": 0.16769065715319756,
+        "n_long_tail_targets": 976,
+        "long_tail_hit_rate@1": 0.0030737704918032786,
+        "long_tail_hit_rate@3": 0.015368852459016393,
+        "long_tail_hit_rate@5": 0.040983606557377046,
+        "long_tail_hit_rate@10": 0.16495901639344263,
+        "catalogue_coverage@5": 47
+      }
+    },
+    "examples": {
+      "butter + whipped/sour cream": [
+        {
+          "item": "other vegetables",
+          "score": 1.018,
+          "lift": 3.01,
+          "because": "butter + whipped/sour cream"
+        },
+        {
+          "item": "whole milk",
+          "score": 0.989,
+          "lift": 2.49,
+          "because": "butter + whipped/sour cream"
+        },
+        {
+          "item": "hard cheese",
+          "score": 0.623,
+          "lift": 8.52,
+          "because": "butter + whipped/sour cream"
+        }
+      ],
+      "citrus fruit + root vegetables": [
+        {
+          "item": "other vegetables",
+          "score": 1.053,
+          "lift": 3.08,
+          "because": "citrus fruit + root vegetables"
+        },
+        {
+          "item": "whole milk",
+          "score": 0.747,
+          "lift": 2.07,
+          "because": "citrus fruit + root vegetables"
+        },
+        {
+          "item": "tropical fruit",
+          "score": 0.541,
+          "lift": 2.98,
+          "because": "citrus fruit + root vegetables"
+        }
+      ],
+      "beef + onions": [
+        {
+          "item": "other vegetables",
+          "score": 0.723,
+          "lift": 2.4,
+          "because": "onions"
+        },
+        {
+          "item": "root vegetables",
+          "score": 0.578,
+          "lift": 3.08,
+          "because": "beef"
+        },
+        {
+          "item": "whole milk",
+          "score": 0.509,
+          "lift": 1.6,
+          "because": "beef"
+        }
+      ],
+      "bottled beer + soda": [
+        {
+          "item": "bottled water",
+          "score": 0.508,
+          "lift": 2.78,
+          "because": "bottled beer + soda"
+        },
+        {
+          "item": "other vegetables",
+          "score": 0.283,
+          "lift": 1.28,
+          "because": "bottled beer + soda"
+        },
+        {
+          "item": "rolls/buns",
+          "score": 0.25,
+          "lift": 1.23,
+          "because": "soda"
+        }
+      ]
+    }
+  }
+}
